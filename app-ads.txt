@@ -1,0 +1,6 @@
+# app-ads.txt do Football Dynasty (AdMob)
+# TROCAR antes de publicar: substitua pub-XXXXXXXXXXXXXXXX pelo seu ID de editor do AdMob
+# (AdMob > Apps > Ver todos os apps > app-ads.txt > "Como configurar o app-ads.txt" > copiar a linha pronta).
+# O arquivo precisa ficar na RAIZ do domínio do "site do desenvolvedor" informado no Play Console
+# (ex.: https://sannzinhok.github.io/app-ads.txt). Linhas que começam com # são comentários e podem ficar.
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
