@@ -29,11 +29,12 @@
   <section id="pt" lang="pt-BR">
     <h1>Política de Privacidade</h1>
     <p class="meta">Football Dynasty (Android, identificador <code>app.footballdynasty.manager</code>)<br>
-      Vigente a partir de 1º de dezembro de 2026 · Última atualização: 9 de dezembro de 2026</p>
+      Vigente a partir de 1º de dezembro de 2026 · Última atualização: 10 de dezembro de 2026</p>
 
     <div class="box"><strong>Resumo:</strong> o Football Dynasty não tem conta com e-mail ou senha. Suas carreiras ficam salvas só no seu aparelho.
       Só se você usar a <strong>Competição entre amigos</strong> (opcional), o jogo envia ao ranking do grupo um ID anônimo, o apelido
-      que você escolher e a pontuação dessa carreira (seção 5). Os anúncios
+      que você escolher e a pontuação dessa carreira (seção 5). Quando você faz uma compra, o código da compra é conferido no nosso servidor
+      para evitar fraude (seção 4). Os anúncios
       (opcionais, com recompensa) são do Google AdMob, e as compras são processadas pelo Google Play — esses serviços do Google
       tratam alguns dados conforme explicado abaixo e conforme o seu consentimento.</div>
 
@@ -44,7 +45,7 @@
 
     <h2>2. Dados que ficam só no seu aparelho</h2>
     <p>Estes dados são criados por você ao jogar e <strong>nunca são enviados para nós</strong> nem para servidores
-      (a única exceção é o ranking da Competição entre amigos, se você usar; veja a seção 5):</p>
+      (as exceções são o ranking da Competição entre amigos, se você usar, e a conferência das compras; veja as seções 4 e 5):</p>
     <ul>
       <li><strong>Carreiras salvas e configurações</strong> (nome do personagem, clube, partidas, finanças do jogo etc.), guardadas no
         armazenamento interno do app (IndexedDB) no seu celular.</li>
@@ -91,9 +92,14 @@
     </ul>
     <p>Todo o pagamento é feito pelo <strong>Google Play</strong>. Dados de pagamento (cartão, endereço de cobrança etc.) são
       coletados e tratados pelo Google, de acordo com a política de privacidade do Google — <strong>nós não recebemos esses dados</strong>.
-      O app recebe do Google Play apenas a confirmação da compra (qual produto foi comprado e um código da compra) para liberar o item
-      no seu aparelho; essa confirmação não é enviada para nenhum servidor nosso. Ao abrir, o jogo consulta o Google Play para confirmar o
-      Premium e entregar pacotes pagos que ainda não tinham sido creditados. Reembolsos seguem as regras do Google Play.</p>
+      O app recebe do Google Play apenas a confirmação da compra (qual produto foi comprado e um código da compra).</p>
+    <p><strong>Conferência da compra:</strong> antes de liberar o Premium ou creditar um pacote, o jogo envia ao nosso servidor (o mesmo
+      Supabase da seção 5, em São Paulo) o <strong>produto</strong>, o <strong>código da compra</strong> e o <strong>ID anônimo</strong> do
+      aparelho. O servidor pergunta ao Google Play se a compra existe e está paga e guarda esse registro (código, produto, ID anônimo,
+      número do pedido do Google Play e data) para impedir que o mesmo código seja usado duas vezes ou por outra pessoa. Não recebemos
+      nome, e-mail nem dados de pagamento. Sem internet, a compra fica guardada no aparelho e é conferida depois. Ao abrir, o jogo também
+      consulta o Google Play para confirmar o Premium e entregar pacotes pagos que ainda não tinham sido creditados. Reembolsos seguem as
+      regras do Google Play.</p>
 
     <h2>5. Competição entre amigos (opcional)</h2>
     <p>No menu inicial, em <strong>Competição entre amigos</strong>, você pode criar um grupo ou entrar num grupo com um código de 6 letras
@@ -120,7 +126,8 @@
       recurso que você pediu ao entrar num grupo (LGPD art. 7º, V; GDPR art. 6(1)(b));
       os anúncios personalizados dependem do seu <strong>consentimento</strong> (LGPD art. 7º, I; GDPR art. 6(1)(a)); anúncios não
       personalizados, segurança e prevenção de fraude se apoiam no <strong>legítimo interesse</strong> (LGPD art. 7º, IX; GDPR art. 6(1)(f));
-      as compras se apoiam na <strong>execução do contrato</strong> com você (LGPD art. 7º, V; GDPR art. 6(1)(b)). Se você nos escrever,
+      as compras e a conferência delas se apoiam na <strong>execução do contrato</strong> com você (LGPD art. 7º, V; GDPR art. 6(1)(b)) e, na
+      prevenção de fraude, no <strong>legítimo interesse</strong> (LGPD art. 7º, IX; GDPR art. 6(1)(f)). Se você nos escrever,
       usamos seu e-mail apenas para responder.</p>
 
     <h2>7. Seus direitos</h2>
@@ -136,14 +143,17 @@
       <li><strong>Dados de anúncios:</strong> redefina ou apague o ID de publicidade no Android e use os controles da sua Conta Google
         (<a href="https://myadcenter.google.com" target="_blank" rel="noopener">myadcenter.google.com</a>).</li>
       <li><strong>Pedidos para nós:</strong> escreva para <a href="mailto:ghostia.santiago@gmail.com">ghostia.santiago@gmail.com</a>.
-        Se você não usou a Competição entre amigos, não guardamos dados seus; e-mails de suporte são apagados quando você
+        Se você não usou a Competição entre amigos nem fez compras, não guardamos dados seus; e-mails de suporte são apagados quando você
         pedir ou quando não forem mais necessários. Respondemos em até 15 dias.</li>
+      <li><strong>Registro das compras:</strong> o registro da conferência (código da compra, produto, ID anônimo, número do pedido e data)
+        é guardado enquanto for necessário para evitar fraude e cumprir obrigações legais. Para pedir a exclusão, escreva para o e-mail acima
+        com o número do pedido do Google Play (está no recibo do Google).</li>
       <li><strong>Ranking da Competição entre amigos:</strong> escreva para o e-mail acima com o código do grupo e o seu apelido, e
         apagamos o seu apelido e a sua pontuação do servidor. Grupos e jogadores sem atividade podem ser apagados pelo desenvolvedor.</li>
     </ul>
 
     <h2>9. Segurança e transferência internacional</h2>
-    <p>As comunicações com os serviços do Google (anúncios e compras) e com o servidor do ranking são criptografadas em trânsito (HTTPS/TLS).
+    <p>As comunicações com os serviços do Google (anúncios e compras) e com o nosso servidor (ranking e conferência das compras) são criptografadas em trânsito (HTTPS/TLS).
       No servidor do ranking, regras de acesso fazem cada pessoa ver só os grupos de que participa e alterar só a própria pontuação. O Google pode tratar
       dados em servidores fora do Brasil e da sua região, com as garantias descritas na política do Google.</p>
 
@@ -165,11 +175,12 @@
   <section id="en" lang="en">
     <h1>Privacy Policy</h1>
     <p class="meta">Football Dynasty (Android, package <code>app.footballdynasty.manager</code>)<br>
-      Effective December 1, 2026 · Last updated: December 9, 2026</p>
+      Effective December 1, 2026 · Last updated: December 10, 2026</p>
 
     <div class="box"><strong>Summary:</strong> Football Dynasty has no email or password accounts. Your careers are saved only on your device.
       Only if you use <strong>Friends competition</strong> (optional), the game sends the group ranking an anonymous ID, the nickname you choose
-      and that career’s score (section 5). Ads (optional, rewarded)
+      and that career’s score (section 5). When you make a purchase, its purchase token is checked on our server to prevent fraud (section 4).
+      Ads (optional, rewarded)
       are served by Google AdMob and purchases are processed by Google Play — these Google services process some data as described
       below and according to your consent.</div>
 
@@ -178,8 +189,8 @@
       <strong>Football Dynasty</strong> (“we”). Privacy contact: <a href="mailto:ghostia.santiago@gmail.com">ghostia.santiago@gmail.com</a>.</p>
 
     <h2>2. Data that stays on your device</h2>
-    <p>This data is created by you while playing and is <strong>never sent to us</strong> or to any server (the only exception is the Friends competition ranking,
-      if you use it; see section 5):</p>
+    <p>This data is created by you while playing and is <strong>never sent to us</strong> or to any server (the exceptions are the Friends competition ranking,
+      if you use it, and purchase verification; see sections 4 and 5):</p>
     <ul>
       <li><strong>Saved careers and settings</strong> (character name, club, matches, in-game finances, etc.), stored in the app’s
         internal storage (IndexedDB) on your phone.</li>
@@ -225,9 +236,13 @@
     </ul>
     <p>All payments are handled by <strong>Google Play</strong>. Payment data (card, billing address, etc.) is collected and processed by
       Google under Google’s privacy policy — <strong>we do not receive it</strong>. The app only receives the purchase confirmation from
-      Google Play (which product was bought and a purchase token) to unlock the item on your device; this confirmation is not sent to any
-      server of ours. When it starts, the game checks with Google Play to confirm Premium and to deliver paid packs that were not credited
-      yet. Refunds follow Google Play’s rules.</p>
+      Google Play (which product was bought and a purchase token).</p>
+    <p><strong>Purchase verification:</strong> before unlocking Premium or crediting a pack, the game sends our server (the same Supabase
+      server as in section 5, in São Paulo) the <strong>product</strong>, the <strong>purchase token</strong> and the device’s
+      <strong>anonymous ID</strong>. The server asks Google Play whether the purchase exists and is paid and keeps that record (token,
+      product, anonymous ID, Google Play order number and date) so the same token can’t be used twice or by someone else. We don’t receive
+      your name, email or payment data. Offline, the purchase is kept on the device and verified later. When it starts, the game also checks
+      with Google Play to confirm Premium and to deliver paid packs that were not credited yet. Refunds follow Google Play’s rules.</p>
 
     <h2>5. Friends competition (optional)</h2>
     <p>In the main menu, under <strong>Competição entre amigos</strong> (Friends competition), you can create a group or join one with a
@@ -253,8 +268,9 @@
     <p>Where applicable: the Friends competition ranking relies on the <strong>performance of a contract</strong> with you, as it is the
       feature you asked for by joining a group (GDPR Art. 6(1)(b); LGPD Art. 7, V); personalized
       ads rely on your <strong>consent</strong> (GDPR Art. 6(1)(a); LGPD Art. 7, I); non-personalized ads, security and fraud prevention rely on
-      <strong>legitimate interests</strong> (GDPR Art. 6(1)(f); LGPD Art. 7, IX); purchases rely on the <strong>performance of a contract</strong>
-      with you (GDPR Art. 6(1)(b); LGPD Art. 7, V). If you email us, we use your address only to reply.</p>
+      <strong>legitimate interests</strong> (GDPR Art. 6(1)(f); LGPD Art. 7, IX); purchases and their verification rely on the <strong>performance of a contract</strong>
+      with you (GDPR Art. 6(1)(b); LGPD Art. 7, V) and, for fraud prevention, on <strong>legitimate interests</strong> (GDPR Art. 6(1)(f);
+      LGPD Art. 7, IX). If you email us, we use your address only to reply.</p>
 
     <h2>7. Your rights</h2>
     <p>Under the GDPR and the LGPD you may request access, rectification, erasure, restriction, portability and information about sharing, object
@@ -268,14 +284,17 @@
       <li><strong>Ad data:</strong> reset or delete your advertising ID on Android and use your Google Account controls
         (<a href="https://myadcenter.google.com" target="_blank" rel="noopener">myadcenter.google.com</a>).</li>
       <li><strong>Requests to us:</strong> email <a href="mailto:ghostia.santiago@gmail.com">ghostia.santiago@gmail.com</a>. If you haven’t used the
-        Friends competition, we keep no data about you; support emails are deleted on request or when no longer needed. We reply within
-        15 days.</li>
+        Friends competition or made purchases, we keep no data about you; support emails are deleted on request or when no longer needed.
+        We reply within 15 days.</li>
+      <li><strong>Purchase records:</strong> the verification record (purchase token, product, anonymous ID, order number and date) is kept
+        as long as needed to prevent fraud and meet legal obligations. To request deletion, email us with the Google Play order number (it is
+        on Google’s receipt).</li>
       <li><strong>Friends competition ranking:</strong> email us with the group code and your nickname and we will delete your nickname and score
         from the server. Inactive groups and players may be deleted by the developer.</li>
     </ul>
 
     <h2>9. Security and international transfers</h2>
-    <p>Communications with Google services (ads and purchases) and with the ranking server are encrypted in transit (HTTPS/TLS). On the ranking
+    <p>Communications with Google services (ads and purchases) and with our server (ranking and purchase verification) are encrypted in transit (HTTPS/TLS). On the ranking
       server, access rules let each person see only the groups they belong to and change only their own score. Google may process data on servers outside
       your country, with the safeguards described in Google’s policies.</p>
 
