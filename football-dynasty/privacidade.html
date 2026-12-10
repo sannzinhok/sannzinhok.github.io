@@ -110,9 +110,12 @@
       <li>os <strong>números da carreira do grupo</strong>: pontos, temporadas, jogos, vitórias, empates, derrotas, gols, divisão atual,
         troféus do jogo, um código da carreira e a versão do jogo.</li>
     </ul>
-    <p>Esses dados ficam visíveis <strong>só para quem está no mesmo grupo</strong>. O servidor é o <strong>Supabase</strong> (Supabase Inc.),
+    <p>Quem está no mesmo grupo vê esses dados no ranking do grupo. Além disso, desde a versão 0.8.8 o jogo tem um
+      <strong>ranking geral</strong>, visível para todos os jogadores da Competição entre amigos, que mostra só o
+      <strong>apelido</strong>, o clube, o país, a divisão e os números da carreira (pontos, temporadas, jogos, vitórias, empates, derrotas,
+      gols e quantidade de troféus). O ranking geral não mostra o código nem o nome do grupo, nem o ID anônimo. O servidor é o <strong>Supabase</strong> (Supabase Inc.),
       com o banco de dados em São Paulo, Brasil, que trata os dados só para fazer o ranking funcionar e, como qualquer servidor, recebe o
-      endereço IP do aparelho. Não use seu nome verdadeiro como apelido se não quiser que os amigos do grupo o vejam.</p>
+      endereço IP do aparelho. Não use seu nome verdadeiro como apelido se não quiser que outros jogadores o vejam.</p>
 
     <h2>5.1. O que não fazemos</h2>
     <ul>
@@ -154,7 +157,7 @@
 
     <h2>9. Segurança e transferência internacional</h2>
     <p>As comunicações com os serviços do Google (anúncios e compras) e com o nosso servidor (ranking e conferência das compras) são criptografadas em trânsito (HTTPS/TLS).
-      No servidor do ranking, regras de acesso fazem cada pessoa ver só os grupos de que participa e alterar só a própria pontuação. O Google pode tratar
+      No servidor do ranking, regras de acesso fazem cada pessoa ver só os grupos de que participa e alterar só a própria pontuação; o ranking geral mostra apenas os dados listados na seção 5. O Google pode tratar
       dados em servidores fora do Brasil e da sua região, com as garantias descritas na política do Google.</p>
 
     <h2>10. Crianças e adolescentes</h2>
@@ -253,9 +256,12 @@
       <li>the <strong>group career’s numbers</strong>: points, seasons, matches, wins, draws, losses, goals, current division, in-game trophies,
         a career code and the game version.</li>
     </ul>
-    <p>This data is visible <strong>only to members of the same group</strong>. The server is <strong>Supabase</strong> (Supabase Inc.), with
+    <p>Members of the same group see this data in the group ranking. In addition, since version 0.8.8 the game has an
+      <strong>overall ranking</strong>, visible to all Friends competition players, which shows only the <strong>nickname</strong>,
+      the club, the country, the division and the career numbers (points, seasons, matches, wins, draws, losses, goals and number of
+      trophies). The overall ranking does not show the group code or name, or the anonymous ID. The server is <strong>Supabase</strong> (Supabase Inc.), with
       the database in São Paulo, Brazil; it processes the data only to run the ranking and, like any server, receives the device’s IP address.
-      Don’t use your real name as a nickname if you don’t want group members to see it.</p>
+      Don’t use your real name as a nickname if you don’t want other players to see it.</p>
 
     <h2>5.1. What we don’t do</h2>
     <ul>
@@ -295,7 +301,7 @@
 
     <h2>9. Security and international transfers</h2>
     <p>Communications with Google services (ads and purchases) and with our server (ranking and purchase verification) are encrypted in transit (HTTPS/TLS). On the ranking
-      server, access rules let each person see only the groups they belong to and change only their own score. Google may process data on servers outside
+      server, access rules let each person see only the groups they belong to and change only their own score; the overall ranking shows only the data listed in section 5. Google may process data on servers outside
       your country, with the safeguards described in Google’s policies.</p>
 
     <h2>10. Children</h2>
