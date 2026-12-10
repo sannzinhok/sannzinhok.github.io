@@ -29,10 +29,11 @@
   <section id="pt" lang="pt-BR">
     <h1>Política de Privacidade</h1>
     <p class="meta">Football Dynasty (Android, identificador <code>app.footballdynasty.manager</code>)<br>
-      Vigente a partir de 1º de dezembro de 2026 · Última atualização: 5 de dezembro de 2026</p>
+      Vigente a partir de 1º de dezembro de 2026 · Última atualização: 9 de dezembro de 2026</p>
 
-    <div class="box"><strong>Resumo:</strong> o Football Dynasty não tem conta, login nem servidor próprio. O desenvolvedor
-      <strong>não coleta nenhum dado pessoal</strong> seu. Suas carreiras ficam salvas só no seu aparelho. Os anúncios
+    <div class="box"><strong>Resumo:</strong> o Football Dynasty não tem conta com e-mail ou senha. Suas carreiras ficam salvas só no seu aparelho.
+      Só se você usar a <strong>Competição entre amigos</strong> (opcional), o jogo envia ao ranking do grupo um ID anônimo, o apelido
+      que você escolher e a pontuação dessa carreira (seção 5). Os anúncios
       (opcionais, com recompensa) são do Google AdMob, e as compras são processadas pelo Google Play — esses serviços do Google
       tratam alguns dados conforme explicado abaixo e conforme o seu consentimento.</div>
 
@@ -42,8 +43,8 @@
       <a href="mailto:ghostia.santiago@gmail.com">ghostia.santiago@gmail.com</a>.</p>
 
     <h2>2. Dados que ficam só no seu aparelho</h2>
-    <p>Estes dados são criados por você ao jogar e <strong>nunca são enviados para nós</strong> nem para servidores nossos
-      (não temos servidores):</p>
+    <p>Estes dados são criados por você ao jogar e <strong>nunca são enviados para nós</strong> nem para servidores
+      (a única exceção é o ranking da Competição entre amigos, se você usar; veja a seção 5):</p>
     <ul>
       <li><strong>Carreiras salvas e configurações</strong> (nome do personagem, clube, partidas, finanças do jogo etc.), guardadas no
         armazenamento interno do app (IndexedDB) no seu celular.</li>
@@ -55,7 +56,7 @@
         (o Premium também fica vinculado à sua conta do Google Play e pode ser restaurado).</li>
     </ul>
     <p>O jogo funciona sem internet. A conexão é usada apenas para carregar anúncios, para fazer compras pelo Google Play e, só se você
-      escolher, para baixar o pacote extra de ligas. O pacote é um arquivo público hospedado no GitHub; o download não envia dados do jogo nem
+      escolher, para baixar o pacote extra de ligas e para usar a Competição entre amigos. O pacote é um arquivo público hospedado no GitHub; o download não envia dados do jogo nem
       seus, mas, como em qualquer download, o GitHub recebe o endereço IP do aparelho (política de privacidade do GitHub).</p>
 
     <h2>3. Anúncios (Google AdMob)</h2>
@@ -94,15 +95,29 @@
       no seu aparelho; essa confirmação não é enviada para nenhum servidor nosso. Ao abrir, o jogo consulta o Google Play para confirmar o
       Premium e entregar pacotes pagos que ainda não tinham sido creditados. Reembolsos seguem as regras do Google Play.</p>
 
-    <h2>5. O que não fazemos</h2>
+    <h2>5. Competição entre amigos (opcional)</h2>
+    <p>No menu inicial, em <strong>Competição entre amigos</strong>, você pode criar um grupo ou entrar num grupo com um código de 6 letras
+      e comparar a pontuação com os amigos. Só se você usar esse recurso, o jogo envia ao servidor do ranking:</p>
     <ul>
-      <li>Não pedimos nome, e-mail, telefone, localização, contatos, câmera ou microfone.</li>
-      <li>Não temos contas de usuário, chat ou recursos sociais.</li>
+      <li>um <strong>ID anônimo</strong> gerado ao acaso para o aparelho (não usa e-mail, telefone nem conta do Google);</li>
+      <li>o <strong>apelido</strong> que você escolher, o nome do grupo e o clube escolhido no jogo;</li>
+      <li>os <strong>números da carreira do grupo</strong>: pontos, temporadas, jogos, vitórias, empates, derrotas, gols, divisão atual,
+        troféus do jogo, um código da carreira e a versão do jogo.</li>
+    </ul>
+    <p>Esses dados ficam visíveis <strong>só para quem está no mesmo grupo</strong>. O servidor é o <strong>Supabase</strong> (Supabase Inc.),
+      com o banco de dados em São Paulo, Brasil, que trata os dados só para fazer o ranking funcionar e, como qualquer servidor, recebe o
+      endereço IP do aparelho. Não use seu nome verdadeiro como apelido se não quiser que os amigos do grupo o vejam.</p>
+
+    <h2>5.1. O que não fazemos</h2>
+    <ul>
+      <li>Não pedimos nome real, e-mail, telefone, localização, contatos, câmera ou microfone.</li>
+      <li>Não temos chat. O único recurso social é o ranking opcional da Competição entre amigos.</li>
       <li>Não vendemos dados e não usamos ferramentas de análise (analytics) próprias.</li>
     </ul>
 
     <h2>6. Bases legais (LGPD e GDPR)</h2>
-    <p>Como não coletamos dados pessoais, a maior parte desta política descreve tratamentos feitos pelo Google. Quando aplicável:
+    <p>Quando aplicável: o ranking da Competição entre amigos se apoia na <strong>execução do contrato</strong> com você, porque é o
+      recurso que você pediu ao entrar num grupo (LGPD art. 7º, V; GDPR art. 6(1)(b));
       os anúncios personalizados dependem do seu <strong>consentimento</strong> (LGPD art. 7º, I; GDPR art. 6(1)(a)); anúncios não
       personalizados, segurança e prevenção de fraude se apoiam no <strong>legítimo interesse</strong> (LGPD art. 7º, IX; GDPR art. 6(1)(f));
       as compras se apoiam na <strong>execução do contrato</strong> com você (LGPD art. 7º, V; GDPR art. 6(1)(b)). Se você nos escrever,
@@ -121,12 +136,15 @@
       <li><strong>Dados de anúncios:</strong> redefina ou apague o ID de publicidade no Android e use os controles da sua Conta Google
         (<a href="https://myadcenter.google.com" target="_blank" rel="noopener">myadcenter.google.com</a>).</li>
       <li><strong>Pedidos para nós:</strong> escreva para <a href="mailto:ghostia.santiago@gmail.com">ghostia.santiago@gmail.com</a>.
-        Como não guardamos dados seus, normalmente não haverá nada a apagar do nosso lado; e-mails de suporte são apagados quando você
+        Se você não usou a Competição entre amigos, não guardamos dados seus; e-mails de suporte são apagados quando você
         pedir ou quando não forem mais necessários. Respondemos em até 15 dias.</li>
+      <li><strong>Ranking da Competição entre amigos:</strong> escreva para o e-mail acima com o código do grupo e o seu apelido, e
+        apagamos o seu apelido e a sua pontuação do servidor. Grupos e jogadores sem atividade podem ser apagados pelo desenvolvedor.</li>
     </ul>
 
     <h2>9. Segurança e transferência internacional</h2>
-    <p>As comunicações com os serviços do Google (anúncios e compras) são criptografadas em trânsito (HTTPS/TLS). O Google pode tratar
+    <p>As comunicações com os serviços do Google (anúncios e compras) e com o servidor do ranking são criptografadas em trânsito (HTTPS/TLS).
+      No servidor do ranking, regras de acesso fazem cada pessoa ver só os grupos de que participa e alterar só a própria pontuação. O Google pode tratar
       dados em servidores fora do Brasil e da sua região, com as garantias descritas na política do Google.</p>
 
     <h2>10. Crianças e adolescentes</h2>
@@ -147,10 +165,11 @@
   <section id="en" lang="en">
     <h1>Privacy Policy</h1>
     <p class="meta">Football Dynasty (Android, package <code>app.footballdynasty.manager</code>)<br>
-      Effective December 1, 2026 · Last updated: December 5, 2026</p>
+      Effective December 1, 2026 · Last updated: December 9, 2026</p>
 
-    <div class="box"><strong>Summary:</strong> Football Dynasty has no accounts, no login and no servers of its own. The developer
-      <strong>does not collect any personal data</strong> from you. Your careers are saved only on your device. Ads (optional, rewarded)
+    <div class="box"><strong>Summary:</strong> Football Dynasty has no email or password accounts. Your careers are saved only on your device.
+      Only if you use <strong>Friends competition</strong> (optional), the game sends the group ranking an anonymous ID, the nickname you choose
+      and that career’s score (section 5). Ads (optional, rewarded)
       are served by Google AdMob and purchases are processed by Google Play — these Google services process some data as described
       below and according to your consent.</div>
 
@@ -159,7 +178,8 @@
       <strong>Football Dynasty</strong> (“we”). Privacy contact: <a href="mailto:ghostia.santiago@gmail.com">ghostia.santiago@gmail.com</a>.</p>
 
     <h2>2. Data that stays on your device</h2>
-    <p>This data is created by you while playing and is <strong>never sent to us</strong> (we have no servers):</p>
+    <p>This data is created by you while playing and is <strong>never sent to us</strong> or to any server (the only exception is the Friends competition ranking,
+      if you use it; see section 5):</p>
     <ul>
       <li><strong>Saved careers and settings</strong> (character name, club, matches, in-game finances, etc.), stored in the app’s
         internal storage (IndexedDB) on your phone.</li>
@@ -171,7 +191,7 @@
         to your Google Play account and can be restored).</li>
     </ul>
     <p>The game works offline. An internet connection is used only to load ads, to make purchases through Google Play and, only if you
-      choose, to download the extra league pack. The pack is a public file hosted on GitHub; the download sends no game or personal data, but,
+      choose, to download the extra league pack and to use the Friends competition. The pack is a public file hosted on GitHub; the download sends no game or personal data, but,
       as with any download, GitHub receives the device’s IP address (GitHub’s privacy policy applies).</p>
 
     <h2>3. Advertising (Google AdMob)</h2>
@@ -209,15 +229,29 @@
       server of ours. When it starts, the game checks with Google Play to confirm Premium and to deliver paid packs that were not credited
       yet. Refunds follow Google Play’s rules.</p>
 
-    <h2>5. What we don’t do</h2>
+    <h2>5. Friends competition (optional)</h2>
+    <p>In the main menu, under <strong>Competição entre amigos</strong> (Friends competition), you can create a group or join one with a
+      6-letter code and compare scores with friends. Only if you use it, the game sends the ranking server:</p>
     <ul>
-      <li>We don’t ask for your name, email, phone number, location, contacts, camera or microphone.</li>
-      <li>There are no user accounts, chat or social features.</li>
+      <li>a random <strong>anonymous ID</strong> for the device (no email, phone number or Google account);</li>
+      <li>the <strong>nickname</strong> you choose, the group name and the in-game club you picked;</li>
+      <li>the <strong>group career’s numbers</strong>: points, seasons, matches, wins, draws, losses, goals, current division, in-game trophies,
+        a career code and the game version.</li>
+    </ul>
+    <p>This data is visible <strong>only to members of the same group</strong>. The server is <strong>Supabase</strong> (Supabase Inc.), with
+      the database in São Paulo, Brazil; it processes the data only to run the ranking and, like any server, receives the device’s IP address.
+      Don’t use your real name as a nickname if you don’t want group members to see it.</p>
+
+    <h2>5.1. What we don’t do</h2>
+    <ul>
+      <li>We don’t ask for your real name, email, phone number, location, contacts, camera or microphone.</li>
+      <li>There is no chat. The only social feature is the optional Friends competition ranking.</li>
       <li>We don’t sell data and we don’t use our own analytics tools.</li>
     </ul>
 
     <h2>6. Legal bases (GDPR and Brazil’s LGPD)</h2>
-    <p>Since we don’t collect personal data, most of this policy describes processing carried out by Google. Where applicable: personalized
+    <p>Where applicable: the Friends competition ranking relies on the <strong>performance of a contract</strong> with you, as it is the
+      feature you asked for by joining a group (GDPR Art. 6(1)(b); LGPD Art. 7, V); personalized
       ads rely on your <strong>consent</strong> (GDPR Art. 6(1)(a); LGPD Art. 7, I); non-personalized ads, security and fraud prevention rely on
       <strong>legitimate interests</strong> (GDPR Art. 6(1)(f); LGPD Art. 7, IX); purchases rely on the <strong>performance of a contract</strong>
       with you (GDPR Art. 6(1)(b); LGPD Art. 7, V). If you email us, we use your address only to reply.</p>
@@ -233,13 +267,16 @@
         Premium can be restored through your Google Play account.</li>
       <li><strong>Ad data:</strong> reset or delete your advertising ID on Android and use your Google Account controls
         (<a href="https://myadcenter.google.com" target="_blank" rel="noopener">myadcenter.google.com</a>).</li>
-      <li><strong>Requests to us:</strong> email <a href="mailto:ghostia.santiago@gmail.com">ghostia.santiago@gmail.com</a>. Because we keep no data
-        about you, there is usually nothing to delete on our side; support emails are deleted on request or when no longer needed. We reply within
+      <li><strong>Requests to us:</strong> email <a href="mailto:ghostia.santiago@gmail.com">ghostia.santiago@gmail.com</a>. If you haven’t used the
+        Friends competition, we keep no data about you; support emails are deleted on request or when no longer needed. We reply within
         15 days.</li>
+      <li><strong>Friends competition ranking:</strong> email us with the group code and your nickname and we will delete your nickname and score
+        from the server. Inactive groups and players may be deleted by the developer.</li>
     </ul>
 
     <h2>9. Security and international transfers</h2>
-    <p>Communications with Google services (ads and purchases) are encrypted in transit (HTTPS/TLS). Google may process data on servers outside
+    <p>Communications with Google services (ads and purchases) and with the ranking server are encrypted in transit (HTTPS/TLS). On the ranking
+      server, access rules let each person see only the groups they belong to and change only their own score. Google may process data on servers outside
       your country, with the safeguards described in Google’s policies.</p>
 
     <h2>10. Children</h2>
